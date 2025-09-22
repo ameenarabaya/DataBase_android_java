@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_height="match_parent"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_centerHorizontal="true"
+    >
+
+    <TextView
+        android:id="@+id/txtv"
+        android:layout_height="300dp"
+        android:layout_width="match_parent"
+        android:textSize="20dp"
+
+
+        />
+    <EditText
+        android:id="@+id/edtxtv"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:textSize="20dp"
+        android:text="add your name here"
+        />
+    <EditText
+        android:id="@+id/edtxtvemail"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:textSize="20dp"
+        android:text="add your email"
+        />
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="InsertContact"
+        android:onClick="inserAllContacts"
+        />
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="DeleteContact"
+        android:onClick="DeleteContacts"
+        />
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="getAllContacts"
+        android:onClick="getAllContacts"
+        />
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="getSpeContact"
+        android:onClick="getSpeContact"
+        />
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="updateContact"
+        android:onClick="UpdateContact"
+        />
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="deleteByName"
+        android:onClick="delete"
+        />
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="deleteByEmail"
+        android:onClick="deleteByEmail"
+        />
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="updateContactByEmail"
+        android:onClick="updateContactByEmail"
+        />
+</LinearLayout>
